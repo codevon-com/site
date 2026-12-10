@@ -98,6 +98,9 @@ const projectOrder = [
   'meu-novo-cabelo',
   'eletrificado',
   'fintz-bot',
+  'boratreinar',
+  'mercadle',
+  'pixelforge',
 ] as const;
 
 const projectsByLocale = computed(() => (locale.value === 'pt-BR' ? projectsPt : projectsEn));

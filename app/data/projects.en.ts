@@ -689,5 +689,81 @@ export const projectsEn = {
       { value: 'Historical', label: 'Long-range data available for analysis' },
       { value: 'Lower', label: 'Operational burden on AAWZ internal teams' }
     ]
+  },
+  boratreinar: {
+    title: 'BoraTreinar',
+    cardTitle: 'BoraTreinar — Workout management for personal trainers',
+    description:
+      'A mobile app for personal trainers to build workout plans, manage clients, and track completed sessions.',
+    image: '/portfolio/boratreinar.webp',
+    detailImage: '/portfolio/boratreinar.webp',
+    imageFit: 'contain',
+    website: 'https://codevon.com/boratreinar/',
+    tags: ['Mobile App', 'Fitness', 'Client Management'],
+    about: [
+      'BoraTreinar lets personal trainers assign workout plans with exercises, sets, reps, and weights directly in the app.',
+      'Clients can view their plans and log each completed workout. Trainers can see recent activity and identify clients without a plan or recent workouts.'
+    ],
+    features: [
+      'A dashboard for managing and monitoring clients',
+      'Workout plans with exercises, sets, reps, and weights',
+      'Workout completion logs for clients',
+      'Recent activity indicators for trainers'
+    ],
+    technologies: ['React Native', 'Expo', 'TypeScript', 'Supabase'],
+    results: [
+      { value: 'iOS and Android', label: 'Available on the App Store and Google Play' },
+      { value: '2 roles', label: 'Dedicated experiences for trainers and clients' }
+    ]
+  },
+  mercadle: {
+    title: 'Mercadle',
+    cardTitle: 'Mercadle — A daily Brazilian stock market puzzle',
+    description:
+      'A deduction game in which players use sector clues and financial metrics to identify a company listed on Brazil’s B3 exchange.',
+    image: '/portfolio/mercadle.webp',
+    detailImage: '/portfolio/mercadle.webp',
+    website: 'https://codevon-com.github.io/mercadle/',
+    tags: ['Web App', 'Games', 'Market Data'],
+    about: [
+      'After each guess, Mercadle shows how the selected stock compares with the hidden company. Clues include market cap, dividend yield, and return on equity.',
+      'Players can try the classic and hard daily puzzles or play unlimited practice rounds. The browser saves their history and winning streaks.'
+    ],
+    features: [
+      'Company search by name or ticker',
+      'Visual feedback on how close each metric is',
+      'New daily puzzles at midnight Brasília time',
+      'Shareable results that keep the answer hidden'
+    ],
+    technologies: ['Vue 3', 'Vue Router', 'Vite', 'GitHub Actions'],
+    results: [
+      { value: '3 modes', label: 'Classic, hard, and free practice' },
+      { value: '8 guesses', label: 'Maximum attempts per round' }
+    ]
+  },
+  pixelforge: {
+    title: 'PixelForge',
+    cardTitle: 'PixelForge — A pixel art studio for game assets',
+    description:
+      'A browser-based studio for generating, editing, and exporting sprites and sprite sheets with control over transparency, resolution, and palette.',
+    image: '/portfolio/pixelforge.webp',
+    detailImage: '/portfolio/pixelforge.webp',
+    website: 'https://codevon-com.github.io/pixelforge/',
+    tags: ['Generative AI', 'Game Tools', 'Web App'],
+    about: [
+      'PixelForge combines image generation and pixel editing in one workflow. Generation uses the visitor’s own OpenRouter key, and the asset library stays in the browser.',
+      'Visitors can open the example collection, adjust colors, edit sprites, and export their work without running AI generation.'
+    ],
+    features: [
+      'Sprite generation with resolution, palette, and transparency controls',
+      'Pixel editing with pencil, eraser, grid, and undo',
+      'Exports as individual PNGs, sprite sheets, or ZIP archives with an atlas',
+      'A local library with collection import and export'
+    ],
+    technologies: ['JavaScript', 'Canvas', 'IndexedDB', 'OpenRouter'],
+    results: [
+      { value: '16–128 px', label: 'Native sprite resolutions' },
+      { value: '16 sprites', label: 'Built-in collection ready to edit' }
+    ]
   }
 } as const;

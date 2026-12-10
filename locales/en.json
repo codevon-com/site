@@ -108,6 +108,7 @@
   },
   "portfolio": {
     "back": "Back to Portfolio",
+    "visitWebsite": "Visit project website",
     "about": "About the Project",
     "features": "Key Features",
     "tech": "Technologies Used",
