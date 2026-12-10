@@ -493,8 +493,8 @@ export const projectsPt = {
     cardTitle: 'Automação de Vídeos e Shorts no YouTube com n8n',
     description:
       'Um pipeline ponta a ponta em n8n para gerar, montar, publicar e acompanhar vídeos e Shorts no YouTube em múltiplos idiomas.',
-    image: '/logo_codevon_centered.png',
-    detailImage: '/logo_codevon_centered.png',
+    image: '/portfolio/n8n_logo.svg',
+    detailImage: '/portfolio/n8n_logo.svg',
     imageFit: 'contain',
     tags: ['Automação', 'n8n', 'IA Generativa', 'Pipeline de Mídia'],
     about: [
@@ -691,6 +691,82 @@ export const projectsPt = {
       { value: 'Real-time + EOD', label: 'Cobertura de preços' },
       { value: 'Histórico', label: 'Séries longas para análise' },
       { value: 'Menor', label: 'Carga operacional para o time interno' }
+    ]
+  },
+  boratreinar: {
+    title: 'BoraTreinar',
+    cardTitle: 'BoraTreinar — Gestão de treinos para personal trainers',
+    description:
+      'Um aplicativo para personal trainers montarem rotinas, organizarem seus alunos e acompanharem os treinos concluídos.',
+    image: '/portfolio/boratreinar.webp',
+    detailImage: '/portfolio/boratreinar.webp',
+    imageFit: 'contain',
+    website: 'https://codevon.com/boratreinar/',
+    tags: ['Aplicativo Mobile', 'Fitness', 'Gestão de Alunos'],
+    about: [
+      'No BoraTreinar, personal trainers montam rotinas com exercícios, séries, repetições e cargas, e distribuem os treinos aos alunos pelo aplicativo.',
+      'Os alunos consultam suas rotinas e registram a conclusão de cada treino. O personal acompanha a atividade recente e identifica quem está sem rotina ou sem treinar.'
+    ],
+    features: [
+      'Cadastro e acompanhamento de alunos em um painel',
+      'Planejamento de rotinas com exercícios, séries, repetições e cargas',
+      'Registro de treinos concluídos pelo aluno',
+      'Indicadores de atividade recente para o personal'
+    ],
+    technologies: ['React Native', 'Expo', 'TypeScript', 'Supabase'],
+    results: [
+      { value: 'iOS e Android', label: 'Disponível na App Store e no Google Play' },
+      { value: '2 perfis', label: 'Experiências para personal trainers e alunos' }
+    ]
+  },
+  mercadle: {
+    title: 'Mercadle',
+    cardTitle: 'Mercadle — Desafio diário sobre empresas da B3',
+    description:
+      'Um jogo de dedução em que o jogador usa pistas sobre setores e indicadores financeiros para identificar uma empresa da bolsa brasileira.',
+    image: '/portfolio/mercadle.webp',
+    detailImage: '/portfolio/mercadle.webp',
+    website: 'https://codevon-com.github.io/mercadle/',
+    tags: ['Aplicativo Web', 'Jogos', 'Dados de Mercado'],
+    about: [
+      'A cada palpite, o Mercadle mostra como os indicadores da ação escolhida se comparam aos da empresa escondida. As pistas incluem valor de mercado, dividend yield e retorno sobre o patrimônio.',
+      'O jogo oferece desafios diários nos modos clássico e difícil, além de um modo de treino livre. O histórico e as sequências de vitórias ficam salvos no navegador.'
+    ],
+    features: [
+      'Busca de empresas por nome ou ticker',
+      'Pistas visuais de proximidade para cada indicador',
+      'Desafios renovados à meia-noite no horário de Brasília',
+      'Compartilhamento do resultado sem revelar a resposta'
+    ],
+    technologies: ['Vue 3', 'Vue Router', 'Vite', 'GitHub Actions'],
+    results: [
+      { value: '3 modos', label: 'Clássico, difícil e treino livre' },
+      { value: '8 palpites', label: 'Limite de tentativas por rodada' }
+    ]
+  },
+  pixelforge: {
+    title: 'PixelForge',
+    cardTitle: 'PixelForge — Estúdio de pixel art para jogos',
+    description:
+      'Um estúdio no navegador para gerar, editar e exportar sprites e folhas de sprites, com controle de transparência, resolução e paleta.',
+    image: '/portfolio/pixelforge.webp',
+    detailImage: '/portfolio/pixelforge.webp',
+    website: 'https://codevon-com.github.io/pixelforge/',
+    tags: ['IA Generativa', 'Ferramentas para Jogos', 'Aplicativo Web'],
+    about: [
+      'O PixelForge reúne geração de arte e edição de pixels em um mesmo fluxo. A geração usa a chave OpenRouter do próprio usuário, e a biblioteca fica no navegador.',
+      'É possível abrir a coleção de exemplos, ajustar cores, editar sprites e exportar a arte sem usar a geração por IA.'
+    ],
+    features: [
+      'Geração com opções de resolução, paleta e transparência',
+      'Editor de pixels com lápis, borracha, grade e desfazer',
+      'Exportação de PNGs, folhas de sprites ou ZIP com atlas',
+      'Biblioteca local com importação e exportação de coleções'
+    ],
+    technologies: ['JavaScript', 'Canvas', 'IndexedDB', 'OpenRouter'],
+    results: [
+      { value: '16–128 px', label: 'Resoluções nativas dos sprites' },
+      { value: '16 sprites', label: 'Coleção de exemplo pronta para editar' }
     ]
   }
 } as const;

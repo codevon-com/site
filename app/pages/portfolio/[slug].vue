@@ -25,6 +25,12 @@
         <p class="mt-6 text-xl text-muted-foreground max-w-3xl">
           {{ project.description }}
         </p>
+        <Button v-if="website" as-child class="mt-6">
+          <a :href="website">
+            {{ t('portfolio.visitWebsite') }}
+            <Icon name="lucide:arrow-right" class="h-4 w-4" />
+          </a>
+        </Button>
       </div>
     </section>
 
@@ -144,6 +150,9 @@ const homeHash = (id: string) => localePath({ path: '/', hash: `#${id}` });
 
 const projectsByLocale = computed(() => (locale.value === 'pt-BR' ? projectsPt : projectsEn));
 const project = computed(() => projectsByLocale.value[slug as keyof typeof projectsByLocale.value]);
+const website = computed(() =>
+  project.value && 'website' in project.value ? project.value.website : undefined
+);
 
 const seoTitle = computed(() =>
   project.value
